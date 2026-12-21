@@ -4,7 +4,7 @@
 
 **Software Engineer** · [@sceiiya](https://github.com/sceiiya)
 
-Full-stack software engineer focused on production web applications, developer and AI automation tools, and exploring blockchain and quantum computing.
+Software Engineer focused on building clean, scalable full-stack web applications and products.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-1F2937?style=flat-square&logo=vercel&logoColor=white)](https://www.yesimscheidj.rocks) [![X](https://img.shields.io/badge/X-1F2937?style=flat-square&logo=x&logoColor=white)](https://x.com/sceiiya) [![Email](https://img.shields.io/badge/Email-1F2937?style=flat-square&logo=gmail&logoColor=white)](mailto:sceiiya.official+github@gmail.com)
 
@@ -15,18 +15,18 @@ Full-stack software engineer focused on production web applications, developer a
 | Project | Description | Stack | Links |
 | --- | --- | --- | --- |
 | **Portfolio** | Personal site for selected work, experience, and contact. | React, Vite, Tailwind CSS | [Live](https://www.yesimscheidj.rocks) · [Code](https://github.com/sceiiya/my_portfolio_sch) |
-| **Animazoooki V2** | Anime merch storefront with catalog browsing, cart, and checkout. | React, TypeScript, Vite, Tailwind CSS | [Live](https://animazoooki-v2.vercel.app) · [Code](https://github.com/sceiiya/animazoooki-v2) |
+| **AnimeZoooki V2** | Anime merch storefront with catalog browsing, cart, and checkout. | React, TypeScript, Vite, Tailwind CSS | [Live](https://animazoooki-v2.vercel.app) · [Code](https://github.com/sceiiya/animazoooki-v2) |
 | **HR Solutions V2** | Workforce and HR platform for applications, employee management, and incentive points. | React, TypeScript, Vite, Tailwind CSS | [Live](https://hr-solutions-v2.vercel.app) · [Code](https://github.com/sceiiya/hr-solutions-v2) |
 | **Zoooki Collabs V2** | Creator merch storefront with cart flow and Stripe Checkout. | React, TypeScript, Vite, Stripe | [Live](https://zoooki-collabs-v2.vercel.app) · [Code](https://github.com/sceiiya/zoooki-collabs-v2) |
 | **JS Merch V2** | E-commerce storefront with customer accounts and an admin CRUD dashboard. | React, TypeScript, Vite, Tailwind CSS | [Live](https://js-merch-v2.vercel.app) · [Code](https://github.com/sceiiya/js-merch-v2) |
-| **Tic-Tac-Toe** | Interactive React tic-tac-toe game with a clean, responsive board. | React, Vite | [Live](https://sceiiya-tic-tac-toe.vercel.app/) · [Code](https://github.com/sceiiya/KodegoTechExams) |
+| **Tic-Tac-Toe Multiplayer** | Interactive React tic-tac-toe game with a clean, responsive board. | React, Vite | [Live](https://sceiiya-tic-tac-toe.vercel.app/) · [Code](https://github.com/sceiiya/KodegoTechExams) |
 | **Meme Generator** | Interactive React meme studio for captions and random images. | React, Vite, Tailwind CSS | [Live](https://sceiiya-mini-projects.vercel.app/) · [Code](https://github.com/sceiiya/React-TWCSS-Portf) |
 
 ## Technical stack
 
 ### Languages
 
-![TypeScript](https://img.shields.io/badge/TypeScript-1F2937?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-1F2937?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-1F2937?style=flat-square&logo=rust&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-1F2937?style=flat-square&logo=solidity&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-1F2937?style=flat-square&logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-1F2937?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-1F2937?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-1F2937?style=flat-square&logo=rust&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-1F2937?style=flat-square&logo=postgresql&logoColor=white)
 
 ### Frontend
 
@@ -38,7 +38,7 @@ Full-stack software engineer focused on production web applications, developer a
 
 ### Cloud, APIs & tooling
 
-![Vercel](https://img.shields.io/badge/Vercel-1F2937?style=flat-square&logo=vercel&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-1F2937?style=flat-square&logo=stripe&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-1F2937?style=flat-square) ![Git](https://img.shields.io/badge/Git-1F2937?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-1F2937?style=flat-square&logo=linux&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-1F2937?style=flat-square&logo=figma&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-1F2937?style=flat-square&logo=vercel&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-1F2937?style=flat-square&logo=stripe&logoColor=white) ![Git](https://img.shields.io/badge/Git-1F2937?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-1F2937?style=flat-square&logo=linux&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-1F2937?style=flat-square&logo=figma&logoColor=white)
 
 ## GitHub
 
