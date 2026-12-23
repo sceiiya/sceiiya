@@ -1,6 +1,6 @@
 <div align="center">
 
-# Scheidj
+# Sceiiya
 
 **Software Engineer** · [@sceiiya](https://github.com/sceiiya)
 
