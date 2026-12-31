@@ -49,9 +49,9 @@ Software Engineer focused on building clean, scalable full-stack web application
     <img alt="GitHub stats for sceiiya" src="https://github-readme-stats.vercel.app/api?username=sceiiya&amp;show_icons=true&amp;hide_border=true&amp;bg_color=FFFFFF&amp;title_color=0969DA&amp;icon_color=0969DA&amp;text_color=24292F" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sceiiya&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sceiiya&amp;layout=compact&amp;hide_border=true&amp;bg_color=FFFFFF&amp;title_color=0969DA&amp;text_color=24292F" />
-    <img alt="Top languages for sceiiya" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sceiiya&amp;layout=compact&amp;hide_border=true&amp;bg_color=FFFFFF&amp;title_color=0969DA&amp;text_color=24292F" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sceiiya&amp;exclude_repo=laptop&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sceiiya&amp;exclude_repo=laptop&amp;layout=compact&amp;hide_border=true&amp;bg_color=FFFFFF&amp;title_color=0969DA&amp;text_color=24292F" />
+    <img alt="Top languages for sceiiya" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sceiiya&amp;exclude_repo=laptop&amp;layout=compact&amp;hide_border=true&amp;bg_color=FFFFFF&amp;title_color=0969DA&amp;text_color=24292F" />
   </picture>
 </p>
 
